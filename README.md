@@ -16,11 +16,11 @@ Core Features
 
 - Interfaccia Responsive: UI moderna, pulita e ottimizzata per l'uso quotidiano in ambiente operativo.
 
-Tech Stack (Esempio - personalizzalo con le tue tecnologie)
-Frontend: HTML, CSS, Javascript e Bootstrap
+Tech Stack:
+- Frontend: HTML, CSS, Javascript e Bootstrap
 
-Backend: PHP
+- Backend: PHP
 
-Database: MySQL 
+- Database: MySQL 
 
 <img width="1811" height="863" alt="Screenshot 2026-04-22 205201" src="https://github.com/user-attachments/assets/ea2c312f-76e8-42d7-a590-0430cffbcd88" />
